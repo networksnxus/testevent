@@ -1,0 +1,190 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cricket Event | Nexus Sports</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    /* Global */
+    body {font-family: 'Segoe UI', Tahoma, sans-serif; margin:0; padding:0; background:#f9f9f9; color:#333;}
+    h1, h2, h3 {color:#004d40;}
+    a {text-decoration:none;}
+    .btn {
+      display:inline-block; padding:12px 25px; 
+      background:#e63946; color:white; 
+      border-radius:6px; font-weight:bold;
+      transition:0.3s;
+    }
+    .btn:hover {background:#c1121f;}
+
+    /* Header */
+    header {background:#002f34; padding:15px 30px; display:flex; justify-content:space-between; align-items:center;}
+    header .logo {color:#fff; font-size:22px; font-weight:bold;}
+    nav ul {list-style:none; display:flex; margin:0; padding:0;}
+    nav li {margin:0 15px;}
+    nav a {color:#fff; font-weight:500;}
+
+    /* Hero */
+    .hero {
+      background:url('cricket-bg.jpg') center/cover no-repeat;
+      color:white; text-align:center;
+      padding:120px 20px;
+      background-blend-mode:darken;
+      background-color:rgba(0,0,0,0.5);
+    }
+    .hero h1 {font-size:56px; margin:0;}
+    .hero p {font-size:22px; margin-top:15px;}
+
+    /* Sections */
+    section {padding:60px 20px; max-width:1100px; margin:auto;}
+    .about, .highlights, .booking, .schedule, .gallery {margin-bottom:40px;}
+
+    .about p {font-size:18px; line-height:1.6;}
+
+    .highlights ul {list-style:disc; padding-left:20px; line-height:1.8;}
+
+    .booking {background:#fff3cd; padding:40px; border-radius:12px;}
+    .booking h2 {margin-top:0;}
+    .booking-info {font-size:18px; margin:15px 0;}
+
+    .schedule table {width:100%; border-collapse:collapse; margin-top:20px;}
+    .schedule th, .schedule td {border:1px solid #ddd; padding:12px; text-align:center;}
+    .schedule th {background:#004d40; color:white;}
+
+    /* Gallery */
+    .slider {
+      max-width:1000px; margin:40px auto; position:relative; overflow:hidden; border-radius:12px;
+    }
+    .slides {display:flex; width:500%; animation: slide 20s infinite;}
+    .slides img {width:100%; border-radius:12px;}
+    @keyframes slide {
+      0%   {margin-left:0;}
+      20%  {margin-left:0;}
+      25%  {margin-left:-100%;}
+      45%  {margin-left:-100%;}
+      50%  {margin-left:-200%;}
+      70%  {margin-left:-200%;}
+      75%  {margin-left:-300%;}
+      95%  {margin-left:-300%;}
+      100% {margin-left:0;}
+    }
+
+    /* Footer */
+    footer {background:#002f34; color:#ccc; text-align:center; padding:20px;}
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">🏏 Nexus Sports</div>
+    <nav>
+      <ul>
+        <li><a href="/sports/cricket">Cricket</a></li>
+        <li><a href="/sports/football">Football</a></li>
+        <li><a href="/sports/basketball">Basketball</a></li>
+        <li><a href="/sports/tennis">Tennis</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" src="{% static 'img/classes/class-2.jpeg' %}">
+    <h1>Cricket Championship 2025</h1>
+    <p>Join the ultimate indoor cricket event in Dubai with world-class facilities and thrilling matches!</p>
+    <a href="https://wa.me/971500000000?text=I%20want%20to%20book%20for%20Cricket%20Event" class="btn">Book on WhatsApp</a>
+  </section>
+
+  <!-- About -->
+  <section class="about">
+    <h2>About the Event</h2>
+    <p>
+      The Nexus Sports Cricket Championship 2025 is the biggest indoor cricket tournament 
+      bringing together players from across the UAE. Featuring league matches, knockout rounds, 
+      and grand finals — this event is perfect for both amateurs and professionals.  
+      With state-of-the-art indoor pitches, LED scoreboards, and live commentary, 
+      we ensure a true cricketing experience.
+    </p>
+  </section>
+
+  <!-- Highlights -->
+  <section class="highlights">
+    <h2>Event Highlights</h2>
+    <ul>
+      <li>Professional indoor cricket pitches with synthetic turf</li>
+      <li>Live score updates & digital scoreboard</li>
+      <li>Certified umpires & referees</li>
+      <li>Exclusive team registration & league system</li>
+      <li>Attractive trophies, medals & cash prizes</li>
+    </ul>
+  </section>
+
+  <!-- Schedule -->
+  <section class="schedule">
+    <h2>Match Schedule</h2>
+    <table>
+      <tr>
+        <th>Date</th>
+        <th>Match</th>
+        <th>Time</th>
+        <th>Venue</th>
+      </tr>
+      <tr>
+        <td>10 Oct 2025</td>
+        <td>Team A vs Team B</td>
+        <td>6:00 PM</td>
+        <td>Indoor Arena 1</td>
+      </tr>
+      <tr>
+        <td>12 Oct 2025</td>
+        <td>Team C vs Team D</td>
+        <td>7:00 PM</td>
+        <td>Indoor Arena 2</td>
+      </tr>
+      <tr>
+        <td>15 Oct 2025</td>
+        <td>Semi Final</td>
+        <td>8:00 PM</td>
+        <td>Main Arena</td>
+      </tr>
+      <tr>
+        <td>20 Oct 2025</td>
+        <td>Final</td>
+        <td>9:00 PM</td>
+        <td>Main Arena</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- Booking -->
+  <section class="booking">
+    <h2>Booking Information</h2>
+    <div class="booking-info">
+      <p><strong>Registration Fee:</strong> AED 500 per team</p>
+      <p><strong>Individual Player Registration:</strong> AED 100</p>
+      <p><strong>WhatsApp Confirmation:</strong> Instant booking confirmation with payment link</p>
+    </div>
+    <a href="https://wa.me/971507207389?text=I%20want%20to%20register%20for%20Cricket%20Event" class="btn">Register Now</a>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery">
+    <h2>Gallery</h2>
+    <div class="slider">
+      <div class="slides">
+        <img src="cricket1.jpg" alt="Cricket Action">
+        <img src="cricket2.jpg" alt="Indoor Match">
+        <img src="cricket3.jpg" alt="Team Celebration">
+        <img src="cricket4.jpg" alt="Final Trophy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Nexus Sports | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
